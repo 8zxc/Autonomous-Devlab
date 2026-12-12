@@ -1,0 +1,10 @@
+{
+  "categories": {
+    "ai-agents": {"weight": 3, "keywords": ["agent", "agents", "agentic", "autonomous", "orchestration"]},
+    "mcp-integrations": {"weight": 3, "keywords": ["mcp", "model context protocol", "tool calling", "integration"]},
+    "developer-productivity": {"weight": 2, "keywords": ["developer tools", "devtools", "cli", "workflow", "productivity", "editor"]},
+    "testing-quality": {"weight": 2, "keywords": ["testing", "test automation", "code review", "static analysis", "observability"]},
+    "security": {"weight": 3, "keywords": ["sandbox", "permissions", "security", "supply chain", "prompt injection"]},
+    "open-source": {"weight": 1, "keywords": ["open source", "github", "repository", "maintainer"]}
+  }
+}
